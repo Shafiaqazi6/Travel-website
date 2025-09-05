@@ -1,0 +1,765 @@
+
+body{
+    padding: 0%;
+    margin: 0%;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow-x: hidden;
+}
+.main{
+    margin: 0%;
+    padding: 0%;
+    height: 100%;
+    width: 100%;
+}
+.cursor{
+    height: 50px;
+    width: 50px;
+    background-image: url(icons8-airplane-take-off-16.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: fixed;
+    overflow: hidden;
+      transition: all cubic-bezier(0.9 0.1 0.9 0.1 );
+      pointer-events: none;
+}
+.hero{
+    height: 70%;
+    width: 100%;
+    background-image: url(best-wine-travel-destinations-to-visit.avif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* opacity: 0.6; */
+}
+.shade{
+    height: 700px;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+}
+.menu-icon{
+    display: none;
+    float: right;
+    margin-top: 10px;
+}
+.nav{
+    height: 80px;
+    width: 100%;
+    opacity: 1;
+}
+.navbar{
+    height: 80px;
+    color: white;
+    display: flex;
+    justify-content:right;
+    margin-top: 0;
+}
+.item{
+    text-decoration: none;
+    display: inline;
+    padding-right: 45px;
+    font-size: 20px;
+    margin-top: 30px;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+.logo{
+    height: 45px;
+    width: 120px;
+    margin: 15px 40px;
+    float: left;
+}
+a:hover{
+    color: rgb(43, 146, 146);
+}
+
+
+
+.hero-text{
+    margin-top: 120px;
+    width: 60%;
+    margin-left: 40px;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+}
+.firsth{
+    font-size: 100px;
+    font-weight: 900;
+    
+}
+.para1{
+font-size: 20px;
+}
+.btn{
+    height: 45px;
+    width: 180px;
+    border: none;
+    font-size: 15px;
+    margin-top: 30px;
+background-color: rgb(43, 146, 146);
+color: white;
+border-radius: 5px;
+cursor: pointer;
+}
+.openModalBtn{
+    height: 45px;
+    width: 180px;
+    border: none;
+    font-size: 15px;
+    margin-top: 30px;
+background-color: rgb(43, 146, 146);
+color: white;
+border-radius: 5px;
+cursor: pointer;
+}
+.Popular-tours{
+    height: 500px;
+    width: 100%;
+    margin-top: 50px;
+    display: flex;
+}
+.popular-text{
+    width: 40%;
+    height: 500px;
+    padding-left: 20px;
+   
+}
+.popular{
+    width: 60%;
+    height: 500px;
+    display: flex;
+    margin-left: auto;
+    margin-right: auto;
+}
+#location1,#location2,#location3,#location4{
+    height: 500px;
+    width: 200px;
+margin-right: 20px;
+
+}
+.text{
+    color: white;
+    margin: 50px 5px;
+}
+#location1:hover,#location2:hover,#location3:hover,#location4:hover{
+      transform: scale(1.05); /* zoom effect */
+      cursor: pointer;
+      
+    }
+    
+#location1{
+    background-image: url(mal.jpg);
+    background-repeat: none;
+    background-size: cover;
+}
+#location2{
+    background-image: url(eng.jpg);
+     background-repeat: none;
+    background-size: cover;
+}
+#location3{
+    background-image: url(ital.jpg);
+     background-repeat: none;
+    background-size: cover;
+}
+#location4{
+    background-image: url(tur.jpg);
+     background-repeat: none;
+    background-size: cover;
+}
+
+
+.about{
+    height: 700px;
+    width: 100%;
+    display: flex;
+    margin-top: 50px;
+}
+.about-image{
+    height: 600px;
+    width: 50%;
+}
+.img2{
+    height: 600px;
+    width: 450px;
+    margin: 50px 50px;
+}
+.about-text{
+height: 500px;
+width: 50%;
+margin: 80px 50px;
+color: rgb(31, 31, 31);
+}
+.second{
+    font-family: "Dancing Script", cursive;
+    margin: 0%;
+}
+.heading{
+    margin: 0%;
+    font-size: 80px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.tour-section{
+      width: 100%;
+    height: 1800px;
+}
+.tours{
+    text-align: center;
+}
+.tourimg{
+    height: 290px;
+    width: 360px;
+}
+hr{
+    width: 10%;
+    size: 4;
+    float: left;
+}
+
+.place{
+    font-family: 'Times New Roman', Times, serif;
+}
+.grid-container{
+    width: 100%;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+.grid-item{
+    display: block;
+}
+.review{
+    height: 1400px;
+    width: 100%;
+    background-image: url(best-wine-travel-destinations-to-visit.avif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+   text-align: center;
+}
+.shade2{
+    height: 1400px;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+}
+.head1,.head2{
+    color: white;
+}
+.head1{
+    padding-top: 100px;
+     font-family: "Dancing Script", cursive;
+}
+.head2{
+     font-size: 80px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.review-section{
+    height: 500px;
+    width: 100%;
+    display: flex;
+    gap: 40px;
+    
+}
+.review1{
+    height: 400px;
+    width: 350px;
+    margin-left: 50px;
+     background-color: rgba(0, 0, 0, 0.4);
+}
+.review2{
+height: 400px;
+width: 780px;
+opacity: 0.8;
+    background-color: rgba(43, 146, 146, 0.8);
+}
+.review3{
+    height: 400px;
+    width: 780px;
+    background-color: rgba(0, 0, 0, 0.4);
+    margin-left: 50px;
+    
+}
+.review4{
+    height: 400px;
+    width: 350px;
+    background-color: rgb(253, 251, 251);
+
+}
+.review-para{
+    color: white;
+    opacity: 1;
+    font-size: 20px;
+    padding: 60px 10px;
+    
+}
+.contact{
+    height: 600px;
+    width: 100%;
+    margin: 50px 0px 50px 0px;
+}
+.con-section{
+    height: 500px;
+    width: 100%;
+    display: flex;
+    margin: 0px 20px;
+}
+.contact-details{
+    height: 500px;
+    width: 50%;
+
+}
+.form1{
+    height: 500px;
+    width: 50%;
+}
+form{
+    margin-left: 20px;
+}
+.name,.email,.subject{
+    height: 40px;
+    width: 500px;
+    font-size: 20px;
+}
+.message{
+    height: 80px;
+    width: 84%;
+    font-size: 20px;
+}
+#icon{
+    font-size: 30px;
+    padding: 20px 10px;
+    cursor: pointer;
+}
+.conclusion{
+    height: auto;
+    width: 100%;
+    background-color: rgb(31, 31, 31);
+    color: white;
+    display: flex;
+}
+.nav-repeat{
+    height: 120px;
+    width: 30%;
+    display:flex;
+    justify-content: right;
+    float: right;
+    margin: 0%;
+    align-items: center;
+}
+.concluding-text{
+    height: 120px;
+    width: 70%;
+    margin: 20px 20px 0px 20px;
+}
+.item1{
+    padding-right: 30px;
+    list-style: none;
+    font-size: 20px;
+}
+.item1:hover{
+    color: rgb(185, 178, 178);
+}
+
+/* Modal background */
+.modal {
+  display: none; /* Hidden by default */
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background: rgba(0,0,0,0.6);
+}
+
+/* Modal box */
+.modal-content {
+  background: #fff;
+  margin: 10% auto;
+  padding: 20px;
+  width: 400px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* Close button */
+.closeBtn {
+  float: right;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* Form styling */
+form label {
+  display: block;
+  margin-top: 10px;
+}
+
+form input, form select {
+  width: 90%;
+  height: 20px;
+  padding: 8px;
+  margin-top: 5px;
+}
+ form select{
+    height: 35px;
+ }
+
+form button {
+  margin-top: 15px;
+  width: 100%;
+  padding: 10px;
+  background: teal;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Tablet responsiveness */
+@media (max-width: 1024px) and (min-width: 600px) {
+
+  /* Navbar */
+  .navbar {
+    display: none; /* hidden by default */
+    flex-direction: column;
+    background-color: rgba(0, 0, 0, 0.9);
+    position: absolute;
+    top: 80px;
+    right: 0;
+    width: 250px;
+    height: auto;
+    padding: 20px 0;
+    z-index: 1000;
+  }
+  .cursor{
+    display: none;
+  }
+
+  .navbar li {
+    display: block;
+    text-align: center;
+    padding: 15px;
+  }
+
+  .menu-icon {
+    display: block; /* show hamburger menu */
+    margin-right: 20px;
+  }
+
+  /* Hero text */
+  .firsth {
+    font-size: 60px; /* reduce heading size */
+  }
+
+  .hero-text {
+    width: 80%;
+    margin-left: 20px;
+  }
+
+  /* Popular tours section */
+  .Popular-tours {
+    flex-direction: column;
+    height: auto;
+    text-align: center;
+  }
+
+  .popular-text, .popular {
+    width: 100%;
+    height: auto;
+  }
+
+  .popular {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  #location1, #location2, #location3, #location4 {
+    width: 45%;
+    height: 300px;
+    margin-bottom: 20px;
+  }
+
+  /* About section */
+  .about {
+    flex-direction: column;
+    height: 1700px;
+    text-align: center;
+  }
+
+  .about-text, .about-image {
+    width: 100%;
+    margin: 20px auto;
+  }
+
+  .img2 {
+    width: 80%;
+    height: auto;
+  }
+
+  /* Tours grid */
+  .tour-section{
+    height: 3200px;
+  }
+  .grid-container {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .grid-item {
+    width: 45%;
+    text-align: center;
+  }
+
+  .tourimg {
+    width: 100%;
+    height: auto;
+  }
+
+  /* Reviews */
+  .review{
+    height: 2100px;
+  }
+  .shade2{
+    height: 2100px;
+  }
+  .review-section {
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+  }
+
+  .review1, .review2, .review3, .review4 {
+    width: 80%;
+    margin-bottom: 20px;
+  }
+
+  /* Contact */
+  .contact{
+    height: 1000px;
+  }
+  .con-section {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .contact-details, .form1 {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  .name, .email, .subject, .message {
+    width: 90%;
+  }
+
+  /* Conclusion */
+  .conclusion {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .nav-repeat {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .item1 {
+    padding: 10px;
+  }
+}
+
+
+@media (max-width: 600px) {
+    .cursor {
+        visibility: hidden;
+    }
+    .hero {
+        height: 500px;
+    }
+    .shade {
+        height: 500px;
+    }
+    .logo {
+        height: 30px;
+        width: 60px;
+        margin: 5px 10px;
+    }
+    .nav {
+        height: 20px;
+        display: block;
+    }
+    /* .item {
+        visibility: hidden;
+    } */
+     .navbar{
+        height: 100vh;
+        width: 100%;
+        position: absolute;
+        background-color: rgb(43, 146, 146);
+text-align: center;
+display: none;
+top: 70px;
+left: 0;
+right: 0;
+flex-direction: column;
+gap: 0;
+overflow: hidden;
+     }
+     .navbar .item{
+display: block;
+     }
+     .navbar .item a{
+        font-size: 30px;
+        margin: 50px 0;
+        line-height: 30px;
+     }
+    
+    
+    .menu-icon{
+        display: block;
+        margin-right: 20px;
+        cursor: pointer;
+    }
+    
+    .hero-text {
+        width: 80%;
+        margin: 50px 20px;
+    }
+    .firsth {
+        font-size: 40px;
+    }
+    .heading {
+        font-size: 40px;
+    }
+    .popular {
+        width: 100%;
+        display: block;
+    }
+    .popular-text {
+        width: 100%;
+    }
+    .Popular-tours {
+        height: 2080px;
+        display: block;
+    }
+    #location1,
+    #location2,
+    #location3,
+    #location4 {
+        height: 350px;
+        width: 350px;
+        margin: 20px 20px;
+    }
+    .name,
+    .email,
+    .subject,
+    .message {
+        width: 100% !important; /* prevent overflow */
+        box-sizing: border-box;
+    }
+    .about {
+        height: 1150px;
+        display: block;
+    }
+    .about-image {
+        height: 400px;
+        width: 100%;
+    }
+    .img2 {
+        height: 400px;
+        width: 350px;
+        margin: 20px 30px;
+    }
+    .about-text {
+        width: 100%;
+        height: 650px;
+        margin: 80px 0px 20px 0px;
+    }
+    .second,
+    .heading,
+    .para1,
+    .btn {
+        margin: 15px 10px 0px 10px;
+    }
+    .tour-section {
+        height: 5050px;
+        display: block;
+    }
+    .tourimg {
+        height: 240px;
+        width: 335px;
+    }
+    .grid-container {
+        height: 1580px;
+        display: block;
+    }
+    .grid-item {
+        margin-top: 50px;
+        justify-self: center;
+        /* margin-left: 10px; */
+    }
+    .review {
+        height: 2400px;
+    }
+    .shade2 {
+        height: 2400px;
+    }
+    .review-section {
+        height: 1000px;
+        display: block;
+    }
+    .review2,
+    .review3 {
+        height: 400px;
+        width: 350px;
+    }
+    .review1,
+    .review2,
+    .review3,
+    .review4 {
+        margin-left: 30px;
+    }
+    .contact {
+        height: 1200px;
+    }
+    .con-section {
+        height: 800px;
+        display: block;
+    }
+    input {
+        width: 300px;
+    }
+    textarea {
+        width: 300px;
+    }
+    form {
+        margin-left: 10px;
+    }
+    .form {
+        width: 100%;
+        margin-top: 0%;
+    }
+    .contact-details {
+        width: 100%;
+        margin: 0%;
+    }
+    .conclusion {
+        height: 300px;
+        display: block;
+    }
+    .concluding-text {
+        height: 100px;
+    }
+    .nav-repeat {
+        height: 200px;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+    
+}
